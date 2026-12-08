@@ -1,0 +1,7 @@
+<configuration>
+    <bbox value="73.85505867004396,18.446228529074492,73.91026496887208,18.48823629797054"/>
+    <output-dir value="C:\Users\wise_pc\Desktop\esp32\Smart_Emergency_Corridor\2026-12-06-22-48-03"/>
+    <road-types value="{&quot;Highway&quot;: [&quot;motorway&quot;, &quot;motorway_link&quot;, &quot;trunk&quot;, &quot;trunk_link&quot;, &quot;primary&quot;, &quot;primary_link&quot;, &quot;secondary&quot;, &quot;secondary_link&quot;, &quot;tertiary&quot;, &quot;tertiary_link&quot;, &quot;raceway&quot;, &quot;bus_guideway&quot;], &quot;Railway&quot;: [], &quot;Aeroway&quot;: [], &quot;Waterway&quot;: [], &quot;Aerialway&quot;: [], &quot;Route&quot;: []}"/>
+    <shapes value="True"/>
+    <gzip value="True"/>
+</configuration>
